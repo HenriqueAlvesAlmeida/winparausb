@@ -13,6 +13,8 @@
 
 </div>
 
+<p align="center"><img src="docs/capa.png" alt="WinParaUSB" width="820"/></p>
+
 ## 💡 Por que este projeto existe
 
 Eu queria ter um Windows completo num SSD externo, que liga em qualquer PC, sem depender de programas pagos ou de linha de comando. O WinParaUSB junta todos os passos num assistente simples.
